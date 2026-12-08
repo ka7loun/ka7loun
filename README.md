@@ -16,7 +16,7 @@ Hey, I'm Ahmed. By day I'm the **Tech Lead at GoToGreen**, where we build **Pass
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://pass2green-landing-page.vercel.app"><img src="assets/pass2green.png" alt="Pass2Green"></a>
+      <a href="https://pass2green-landing-page.vercel.app"><img src="assets/pass2green-v2.png" alt="Pass2Green"></a>
       <br><b>Pass2Green</b> &nbsp;<sub>GoToGreen · I lead the tech</sub>
       <br>EU Digital Product Passports and an AI carbon-footprint calculator. Next.js, NestJS, MongoDB Atlas.
     </td>
